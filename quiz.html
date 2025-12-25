@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Quiz - Student Dashboard</title>
+    <style>
+        :root { --primary: #0ea5e9; --bg: #f0f9ff; --text-main: #0f172a; --text-muted: #64748b; --white: #ffffff; --border: #e2e8f0; --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); --radius: 16px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: sans-serif; background: var(--bg); }
+        .ad-banner { width: 100%; height: 120px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid var(--border); }
+        .ad-placeholder { color: var(--text-muted); border: 2px dashed #cbd5e1; padding: 15px 30px; border-radius: 8px; font-weight: 600; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        header { text-align: center; padding: 30px 0; }
+        .nav-bar { display: flex; justify-content: center; gap: 12px; margin-bottom: 40px; }
+        .nav-btn { text-decoration: none; padding: 14px 32px; background: var(--white); color: var(--text-main); border-radius: 50px; font-weight: 600; box-shadow: var(--shadow); }
+        .nav-btn.active { background: var(--primary); color: var(--white); }
+        .main-card { background: var(--white); padding: 40px; border-radius: var(--radius); box-shadow: var(--shadow); }
+        .option { display: block; background: #f8fafc; padding: 15px; border-radius: 10px; margin-bottom: 10px; cursor: pointer; border: 2px solid transparent; }
+        .option:hover { background: #e0f2fe; border-color: var(--primary); }
+        .submit-quiz { background: var(--primary); color: white; border: none; padding: 15px 40px; border-radius: 50px; font-weight: 700; cursor: pointer; display: block; margin: 20px auto; }
+    </style>
+</head>
+<body>
+    <div class="ad-banner"><div class="ad-placeholder">Advertisement Area</div></div>
+    <div class="container">
+        <header><h1>Student Dashboard</h1></header>
+        <nav class="nav-bar">
+            <a href="index.html" class="nav-btn">Home</a>
+            <a href="quiz.html" class="nav-btn active">Take Quiz</a>
+            <a href="results.html" class="nav-btn">Results</a>
+            <a href="rank.html" class="nav-btn">Rank</a>
+            <a href="logout.html" class="nav-btn">Logout</a>
+        </nav>
+        <main class="main-card">
+            <h2>Science Quiz</h2>
+            <div style="margin-top:20px;">
+                <p style="font-weight:600; margin-bottom:15px;">1. What is the chemical symbol for water?</p>
+                <label class="option"><input type="radio" name="q1"> CO2</label>
+                <label class="option"><input type="radio" name="q1"> H2O</label>
+                <label class="option"><input type="radio" name="q1"> O2</label>
+            </div>
+            <button class="submit-quiz">Submit Answer</button>
+        </main>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
